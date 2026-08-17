@@ -1,0 +1,11 @@
+# Local Delta storage root (default location used by fabric_session.py)
+/tmp/lakehouse/
+lakehouse/
+# Spark warehouse / metastore created when using SQL catalog tables
+spark-warehouse/
+metastore_db/
+derby.log
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
