@@ -1,6 +1,6 @@
 # PySpark Development Container
 
-This repository contains a development container configuration for Apache Spark 3.5.5 with Python support, including Jupyter Notebooks and debugging capabilities.
+This repository contains a development container configuration for Apache Spark 4.2.0 with Python support, including Jupyter Notebooks and debugging capabilities.
 
 ## Prerequisites
 
@@ -74,7 +74,7 @@ Note: The container configuration is designed to be modular. You can:
 
 ## Features
 
-- Apache Spark 3.5.5
+- Apache Spark 4.2.0 (Scala 2.13, Java 17)
 - Python 3 support
 - Jupyter Notebooks (auto-starting)
 - Debugging support with debugpy
