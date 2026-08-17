@@ -1,5 +1,6 @@
-# Use the Apache Spark 3.5.5 base image with Scala 2.12, Java 11, and Python 3 on Ubuntu
-FROM apache/spark:3.5.5-scala2.12-java11-python3-ubuntu
+# Use the Apache Spark 4.2.0 base image with Scala 2.13, Java 17, and Python 3 on Ubuntu
+# Note: Spark 4.x dropped Scala 2.12 and requires Java 17+ (Java 11 is no longer supported)
+FROM apache/spark:4.2.0-scala2.13-java17-python3-ubuntu
 
 # Switch to root user to install additional packages
 USER root
@@ -56,7 +57,7 @@ RUN mkdir -p \
 ENV HOME=/home/spark \
     PYTHONUSERBASE=/home/spark/.local \
     PATH=/home/spark/.local/bin:$PATH \
-    PYTHONPATH=/opt/spark/python:/opt/spark/python/lib/py4j-0.10.9.7-src.zip:/opt/spark/python/lib/pyspark.zip:/workspace \
+    PYTHONPATH=/opt/spark/python:/opt/spark/python/lib/py4j-0.10.9.9-src.zip:/opt/spark/python/lib/pyspark.zip:/workspace \
     SPARK_HOME=/opt/spark \
     SPARK_CONF_DIR=/home/spark/.spark \
     SPARK_LOG_DIR=/home/spark/spark-events \
